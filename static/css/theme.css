@@ -1,0 +1,194 @@
+/* Light Theme (Default) */
+:root {
+    --bg-color: #ffffff;
+    --text-color: #333333;
+    --nav-bg: #ffffff;
+    --nav-shadow: rgba(0, 0, 0, 0.1);
+    --card-bg: #ffffff;
+    --card-shadow: rgba(0, 0, 0, 0.1);
+    --border-color: #e0e0e0;
+    --upload-border: #cccccc;
+    --upload-bg: #f9f9f9;
+    --primary-color: #007bff;
+    --primary-hover: #0056b3;
+    --secondary-color: #6c757d;
+    --file-info-bg: #f5f5f5;
+    --panel-bg: #ffffff;
+    --panel-border: #e0e0e0;
+    --scrollbar-track: #f1f1f1;
+    --scrollbar-thumb: #888888;
+}
+
+/* Dark Theme */
+[data-theme="dark"] {
+    --bg-color: #1a1a1a;
+    --text-color: #e0e0e0;
+    --nav-bg: #2d2d2d;
+    --nav-shadow: rgba(0, 0, 0, 0.3);
+    --card-bg: #2d2d2d;
+    --card-shadow: rgba(0, 0, 0, 0.3);
+    --border-color: #404040;
+    --upload-border: #555555;
+    --upload-bg: #252525;
+    --primary-color: #4a9eff;
+    --primary-hover: #6bb0ff;
+    --secondary-color: #a0a0a0;
+    --file-info-bg: #353535;
+    --panel-bg: #2d2d2d;
+    --panel-border: #404040;
+    --scrollbar-track: #2d2d2d;
+    --scrollbar-thumb: #666666;
+}
+
+/* Apply Theme Variables */
+body {
+    background-color: var(--bg-color);
+    color: var(--text-color);
+}
+
+.navbar {
+    background-color: var(--nav-bg);
+    box-shadow: 0 2px 4px var(--nav-shadow);
+}
+
+.nav-title {
+    color: var(--text-color);
+}
+
+.theme-toggle {
+    border-color: var(--text-color);
+    color: var(--text-color);
+}
+
+.theme-toggle:hover {
+    background-color: var(--border-color);
+}
+
+.upload-card {
+    background-color: var(--card-bg);
+    box-shadow: 0 4px 6px var(--card-shadow);
+}
+
+.upload-card h2 {
+    color: var(--text-color);
+}
+
+.upload-description {
+    color: var(--text-color);
+}
+
+.upload-area {
+    border-color: var(--upload-border);
+    background-color: var(--upload-bg);
+}
+
+.upload-area.drag-over {
+    background-color: var(--card-bg);
+    border-color: var(--primary-color);
+}
+
+.upload-text {
+    color: var(--text-color);
+}
+
+.upload-subtext {
+    color: var(--text-color);
+}
+
+.browse-btn {
+    border-color: var(--primary-color);
+    color: var(--primary-color);
+}
+
+.browse-btn:hover {
+    background-color: var(--primary-color);
+    color: var(--bg-color);
+}
+
+.file-info {
+    background-color: var(--file-info-bg);
+    border: 1px solid var(--border-color);
+}
+
+.file-name {
+    color: var(--text-color);
+}
+
+.remove-file {
+    color: var(--text-color);
+}
+
+.remove-file:hover {
+    background-color: var(--border-color);
+}
+
+.submit-btn {
+    background-color: var(--primary-color);
+    color: var(--bg-color);
+}
+
+.submit-btn:hover {
+    background-color: var(--primary-hover);
+}
+
+.results-header h2 {
+    color: var(--text-color);
+}
+
+.download-btn {
+    border-color: var(--primary-color);
+    color: var(--primary-color);
+}
+
+.download-btn:hover {
+    background-color: var(--primary-color);
+    color: var(--bg-color);
+}
+
+.home-btn {
+    border-color: var(--secondary-color);
+    color: var(--secondary-color);
+}
+
+.home-btn:hover {
+    background-color: var(--secondary-color);
+    color: var(--bg-color);
+}
+
+.text-panel {
+    background-color: var(--panel-bg);
+    border: 1px solid var(--panel-border);
+}
+
+.panel-header {
+    border-bottom-color: var(--panel-border);
+    background-color: var(--card-bg);
+}
+
+.panel-header h3 {
+    color: var(--text-color);
+}
+
+.file-label {
+    background-color: var(--file-info-bg);
+    color: var(--text-color);
+    border: 1px solid var(--border-color);
+}
+
+.text-content {
+    background-color: var(--panel-bg);
+    color: var(--text-color);
+}
+
+.text-content::-webkit-scrollbar-track {
+    background: var(--scrollbar-track);
+}
+
+.text-content::-webkit-scrollbar-thumb {
+    background: var(--scrollbar-thumb);
+}
+
+.text-content::-webkit-scrollbar-thumb:hover {
+    background: var(--text-color);
+}
+

@@ -1,0 +1,44 @@
+{% extends "base.html" %}
+
+{% block title %}Upload Document - Text Summarizer{% endblock %}
+
+{% block content %}
+<div class="upload-container">
+    <div class="upload-card">
+        <h2>Upload Text Document</h2>
+        <p class="upload-description">Upload a .txt file to generate a summary</p>
+        
+        <form id="upload-form" action="{{ url_for('upload_file') }}" method="POST" enctype="multipart/form-data">
+            <div class="upload-area" id="upload-area">
+                <input type="file" id="file-input" name="file" accept=".txt" required>
+                <div class="upload-content">
+                    <svg class="upload-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                        <path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"></path>
+                        <polyline points="17 8 12 3 7 8"></polyline>
+                        <line x1="12" y1="3" x2="12" y2="15"></line>
+                    </svg>
+                    <p class="upload-text">Drag and drop your .txt file here</p>
+                    <p class="upload-subtext">or</p>
+                    <button type="button" class="browse-btn" onclick="document.getElementById('file-input').click()">
+                        Browse Files
+                    </button>
+                </div>
+            </div>
+            
+            <div class="file-info" id="file-info" style="display: none;">
+                <span class="file-name" id="file-name"></span>
+                <button type="button" class="remove-file" onclick="removeFile()">×</button>
+            </div>
+            
+            <button type="submit" class="submit-btn" id="submit-btn" style="display: none;">
+                Summarize Document
+            </button>
+        </form>
+    </div>
+</div>
+{% endblock %}
+
+{% block scripts %}
+<script src="{{ url_for('static', filename='js/main.js') }}"></script>
+{% endblock %}
+

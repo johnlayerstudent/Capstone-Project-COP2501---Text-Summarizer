@@ -1,0 +1,41 @@
+{% extends "base.html" %}
+
+{% block title %}Summary Results - Text Summarizer{% endblock %}
+
+{% block content %}
+<div class="results-container">
+    <div class="results-header">
+        <h2>Document Summary</h2>
+        <div class="results-actions">
+            <a href="{{ url_for('download_file', filename=summary_filename) }}" class="download-btn">
+                Download Summary
+            </a>
+            <a href="{{ url_for('index') }}" class="home-btn">
+                Upload New Document
+            </a>
+        </div>
+    </div>
+
+    <div class="side-by-side">
+        <div class="text-panel original-panel">
+            <div class="panel-header">
+                <h3>Original Text</h3>
+                <span class="file-label">{{ filename }}</span>
+            </div>
+            <div class="text-content" id="original-text">
+                {{ original_text|replace('\n', '<br>')|safe }}
+            </div>
+        </div>
+
+        <div class="text-panel summary-panel">
+            <div class="panel-header">
+                <h3>Summarized Text</h3>
+            </div>
+            <div class="text-content" id="summarized-text">
+                {{ summarized_text|replace('\n', '<br>')|safe }}
+            </div>
+        </div>
+    </div>
+</div>
+{% endblock %}
+
